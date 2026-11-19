@@ -2,7 +2,7 @@ local name = 'openvpn';
 
 local go = '1.25';
 local node = '20.18.1';
-local nginx = '1.29.3-alpine3.22';
+local nginx = '1.30.7-alpine3.24';
 local debian = 'bookworm-slim';
 local python = '3.12-slim-bookworm';
 local gcc = '13.4.0';
