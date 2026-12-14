@@ -1,6 +1,6 @@
 import { defineConfig, devices } from '@playwright/test'
 
-const domain = process.env.PLAYWRIGHT_DOMAIN ?? 'bookworm.com'
+const domain = process.env.PLAYWRIGHT_DOMAIN ?? 'trixie.com'
 const app = process.env.PLAYWRIGHT_APP ?? 'openvpn'
 
 export default defineConfig({

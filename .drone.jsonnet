@@ -11,9 +11,9 @@ local store_publisher = 'stable-346';
 
 local openvpn = '2.7.6';
 
-local platform = '26.08.01';
-local distro_default = 'bookworm';
-local distros = ['bookworm', 'buster'];
+local platform = '26.12.01';
+local distro_default = 'trixie';
+local distros = ['trixie', 'bookworm'];
 
 local platform_image(distro) = 'syncloud/platform-' + distro + ':' + platform;
 
