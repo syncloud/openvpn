@@ -11,7 +11,7 @@ local store_publisher = 'stable-346';
 
 local openvpn = '2.7.6';
 
-local platform = '26.12.01';
+local platform = '26.12.02';
 local distro_default = 'trixie';
 local distros = ['trixie', 'bookworm'];
 
